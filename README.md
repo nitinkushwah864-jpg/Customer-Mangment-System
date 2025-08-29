@@ -1,2 +1,2 @@
 # Customer Mangment System 
-
+This system is a menu-driven console application with voice support that allows users to manage customer details in memory. It is good for learning Python fundamentals like input handling, exception handling, list operations, and using external libraries (pyttsx3). For production use, improvements like better data structures, error handling, and database storage would be required.
